@@ -25,7 +25,7 @@ Now you can:
 * Set a retro color scheme: `terminal.color = (ANSI.GREEN, ANSI.BLACK)`
 * Make it bold: `terminal.style = ANSI.BOLD`
 * Make it dim: `terminal.style = ANSI.DIM`
-* Move the cursor to the middle of the screen: `terminal.cursor = (12,40)
+* Move the cursor to the middle of the screen: `terminal.cursor = (12,40)`
 * Find the cursor position: `terminal.cursor`
 * Clear the screen: `terminal.clear()`
 * Reset everything: `terminal.reset()`
